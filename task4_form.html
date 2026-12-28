@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Registration Form</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; background: #f5f7fa; }
+    fieldset { margin: 14px 0; padding: 14px; border: 1px solid #789; }
+    legend { font-weight: bold; color: #891537; }
+    input, select, textarea { margin: 5px 0; padding: 6px; }
+  </style>
+</head>
+<body>
+  <h1>Student Registration Form</h1>
+  <p><strong>Name:</strong> Daniyal Zamam | <strong>Registration No:</strong> 2650029</p>
+  <form id="regform" action="#" method="post" target="_self" autocomplete="on">
+    <fieldset>
+      <legend>Personal Information</legend>
+      <p><label for="fname">Full Name:</label><br>
+      <input type="text" id="fname" name="fullname" placeholder="Enter your name" maxlength="40" size="30" required autofocus></p>
+      <p><label for="email">Email:</label><br>
+      <input type="email" id="email" name="email" placeholder="name@example.com" required></p>
+      <p><label for="pwd">Password (dummy only):</label><br>
+      <input type="password" id="pwd" name="password" minlength="6" required></p>
+      <p><label for="phone">Phone Number (11 digits):</label><br>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{11}" placeholder="03001234567"></p>
+      <p><label for="age">Age:</label><br>
+      <input type="number" id="age" name="age" min="16" max="60" value="18"></p>
+      <p><label for="dob">Date of Birth:</label><br><input type="date" id="dob" name="dob"></p>
+      <p>Gender:<br>
+        <input type="radio" id="male" name="gender" value="male"><label for="male">Male</label>
+        <input type="radio" id="female" name="gender" value="female"><label for="female">Female</label>
+      </p>
+    </fieldset>
+    <fieldset>
+      <legend>Academic Information</legend>
+      <p><label for="inst">Institute (read-only):</label><br>
+      <input type="text" id="inst" name="institute" value="Air University, Bahu Campus" size="30" readonly></p>
+      <p><label for="sid">Student ID (disabled):</label><br>
+      <input type="text" id="sid" name="studentid" value="Assigned later" disabled></p>
+      <p><label for="program">Program:</label><br>
+      <select id="program" name="program">
+        <option value="cs">Computer Science</option><option value="cys">Cyber Security</option><option value="ai">Artificial Intelligence</option>
+      </select></p>
+      <p><label for="city">City:</label><br>
+      <input list="cities" id="city" name="city">
+      <datalist id="cities"><option value="Shorkot"><option value="Multan"><option value="Lahore"><option value="Faisalabad"></datalist></p>
+      <p>Interests:<br>
+        <input type="checkbox" id="web" name="interest" value="web"><label for="web">Web Development</label><br>
+        <input type="checkbox" id="db" name="interest" value="database"><label for="db">Databases</label><br>
+        <input type="checkbox" id="net" name="interest" value="network"><label for="net">Networking</label>
+      </p>
+      <p><label for="colour">Favourite Colour:</label> <input type="color" id="colour" name="colour" value="#891537"></p>
+      <p><label for="skill">Comfort with HTML (1 to 10):</label> <input type="range" id="skill" name="skill" min="1" max="10"></p>
+      <p><label for="photo">Upload Photo:</label> <input type="file" id="photo" name="photo" accept="image/*"></p>
+      <p><label for="msg">Comments:</label><br><textarea id="msg" name="comments" rows="4" cols="40" placeholder="Write your comments here"></textarea></p>
+    </fieldset>
+    <p>
+      <input type="submit" value="Register" formenctype="multipart/form-data">
+      <input type="submit" value="Preview in New Tab" formaction="#" formmethod="get" formtarget="_blank">
+      <input type="submit" value="Save Draft" formnovalidate>
+      <input type="reset" value="Clear Form">
+    </p>
+  </form>
+  <p><label for="ref">Referred by (outside the form):</label>
+  <input type="text" id="ref" name="referral" form="regform"></p>
+  <p><em>Safety note: use dummy information only. The Preview button uses GET, so entered values can appear in the address bar. Never enter a real password.</em></p>
+</body>
+</html>

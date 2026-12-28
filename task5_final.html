@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Student Profile</title>
+  <style>
+    body { background-color: #f4f4f4; font-family: Arial, sans-serif; margin: 24px; color: #222; }
+    h1 { color: #891537; text-align: center; }
+    h2 { color: #24476b; border-bottom: 1px solid #ccd; padding-bottom: 4px; }
+    .highlight { color: darkblue; background-color: lightyellow; padding: 8px; font-weight: bold; }
+    .note { color: darkred; font-style: italic; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #333; padding: 8px; text-align: left; }
+    th { background-color: #891537; color: white; }
+    img, video { max-width: 100%; }
+    fieldset { margin: 12px 0; padding: 12px; }
+  </style>
+</head>
+<body>
+  <h1>My Student Profile</h1>
+  <p style="text-align:center;">Air University, Bahu Campus, Shorkot Cantt.</p>
+  <p style="text-align:center;"><strong>Daniyal Zamam | Registration No: 2650029</strong></p>
+  <hr>
+
+  <h2>About Me</h2>
+  <p class="highlight">My name is Daniyal Zamam.</p>
+  <p>I am a student at Air University, Bahu Campus, Shorkot Cantt. I am learning web development and practicing HTML elements, tables, lists, forms, graphics and media.</p>
+
+  <h2>My Weekly Timetable</h2>
+  <table>
+    <caption>Daniyal's Weekly Study Timetable</caption>
+    <thead><tr><th>Day</th><th>Subject</th><th>Time</th></tr></thead>
+    <tbody>
+      <tr><td>Monday</td><td>Mathematics</td><td>09:00 - 10:00</td></tr>
+      <tr><td>Tuesday</td><td>English</td><td>10:00 - 11:00</td></tr>
+      <tr><td>Wednesday</td><td>AICT Lab</td><td>09:00 - 12:00</td></tr>
+      <tr><td>Thursday</td><td>Programming</td><td>11:00 - 12:00</td></tr>
+      <tr><td colspan="3">Friday: Revision and Self Study</td></tr>
+    </tbody>
+  </table>
+
+  <h2>My Hobbies and Learning Interests</h2>
+  <ul>
+    <li>Reading</li><li>Cricket</li>
+    <li>Programming
+      <ul><li>HTML</li><li>CSS</li></ul>
+    </li>
+  </ul>
+  <h3>Learning Steps</h3>
+  <ol><li>Attend classes</li><li>Practice HTML</li><li>Complete lab activities</li><li>Review lessons</li></ol>
+
+  <h2>My Gallery</h2>
+  <h3>My Photograph</h3>
+  <img src="images/profile.jpg" alt="Illustrative student profile image; replace with your own photograph" width="250">
+  <h3>An SVG Graphic</h3>
+  <svg width="300" height="180" role="img" aria-label="Simple house illustration">
+    <rect width="300" height="180" fill="skyblue"/>
+    <circle cx="240" cy="40" r="25" fill="gold"/>
+    <rect x="80" y="90" width="100" height="70" fill="sandybrown"/>
+    <polygon points="70,90 130,40 190,90" fill="firebrick"/>
+    <rect x="115" y="120" width="30" height="40" fill="saddlebrown"/>
+    <line x1="0" y1="165" x2="300" y2="165" stroke="green" stroke-width="10"/>
+    <text x="10" y="25" font-size="16" fill="black">My Home</text>
+  </svg>
+
+  <h2>My Media</h2>
+  <h3>Audio</h3>
+  <audio controls><source src="media/sound.mp3" type="audio/mpeg">Your browser does not support the audio element.</audio>
+  <h3>Video</h3>
+  <video width="400" controls><source src="media/video.mp4" type="video/mp4">Your browser does not support the video element.</video>
+
+  <h2>Contact / Student Registration Form</h2>
+  <form id="regform" action="#" method="post" target="_self" autocomplete="on">
+    <fieldset><legend>Personal Information</legend>
+      <p><label for="fname">Full Name:</label><br><input type="text" id="fname" name="fullname" value="Daniyal Zamam" maxlength="40" required></p>
+      <p><label for="email">Email:</label><br><input type="email" id="email" name="email" placeholder="name@example.com" required></p>
+      <p><label for="pwd">Password (dummy only):</label><br><input type="password" id="pwd" name="password" minlength="6" required></p>
+      <p><label for="phone">Phone Number:</label><br><input type="tel" id="phone" name="phone" pattern="[0-9]{11}" placeholder="03001234567"></p>
+      <p><label for="dob">Date of Birth:</label><br><input type="date" id="dob" name="dob"></p>
+      <p>Gender:<br><input type="radio" id="male" name="gender" value="male"><label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female"><label for="female">Female</label></p>
+    </fieldset>
+    <fieldset><legend>Academic Information</legend>
+      <p><label for="inst">Institute (read-only):</label><br><input type="text" id="inst" name="institute" value="Air University, Bahu Campus" readonly></p>
+      <p><label for="sid">Student ID (disabled):</label><br><input type="text" id="sid" name="studentid" value="Assigned later" disabled></p>
+      <p><label for="program">Program:</label><br><select id="program" name="program"><option value="cs">Computer Science</option><option value="cys">Cyber Security</option><option value="ai">Artificial Intelligence</option></select></p>
+      <p><label for="city">City:</label><br><input list="cities" id="city" name="city"><datalist id="cities"><option value="Shorkot"><option value="Multan"><option value="Lahore"><option value="Faisalabad"></datalist></p>
+      <p>Interests:<br><input type="checkbox" id="web" name="interest" value="web"><label for="web">Web Development</label><br>
+      <input type="checkbox" id="db" name="interest" value="database"><label for="db">Databases</label><br>
+      <input type="checkbox" id="net" name="interest" value="network"><label for="net">Networking</label></p>
+      <p><label for="colour">Favourite Colour:</label> <input type="color" id="colour" name="colour" value="#891537"></p>
+      <p><label for="skill">HTML Comfort (1–10):</label> <input type="range" id="skill" name="skill" min="1" max="10"></p>
+      <p><label for="photo">Upload Photo:</label> <input type="file" id="photo" name="photo" accept="image/*"></p>
+      <p><label for="msg">Comments:</label><br><textarea id="msg" name="comments" rows="4" cols="40"></textarea></p>
+    </fieldset>
+    <p><input type="submit" value="Register" formenctype="multipart/form-data">
+    <input type="submit" value="Preview in New Tab" formaction="#" formmethod="get" formtarget="_blank">
+    <input type="submit" value="Save Draft" formnovalidate>
+    <input type="reset" value="Clear Form"></p>
+  </form>
+  <p><label for="ref">Referred by (outside the form):</label> <input type="text" id="ref" name="referral" form="regform"></p>
+  <p class="note">Use dummy information only. GET preview data may appear in the address bar; never submit a real password.</p>
+  <hr>
+  <p style="text-align:center;"><small>Created in Lab 09 – Web Development | Daniyal Zamam | 2650029</small></p>
+</body>
+</html>

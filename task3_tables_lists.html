@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Tables and Lists</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; }
+    table { border-collapse: collapse; width: 100%; }
+    th, td { border: 1px solid #333; padding: 9px; text-align: left; }
+    th { background-color: #891537; color: white; }
+    caption { font-weight: bold; padding: 8px; }
+    .highlight { color: darkblue; background-color: lightyellow; padding: 8px; }
+  </style>
+</head>
+<body>
+  <h1>Tables and Lists</h1>
+  <h2>My Weekly Timetable</h2>
+  <table>
+    <caption>Daniyal's Weekly Study Timetable</caption>
+    <thead><tr><th>Day</th><th>Subject</th><th>Time</th></tr></thead>
+    <tbody>
+      <tr><td>Monday</td><td>Mathematics</td><td>09:00 - 10:00</td></tr>
+      <tr><td>Tuesday</td><td>English</td><td>10:00 - 11:00</td></tr>
+      <tr><td>Wednesday</td><td>AICT Lab</td><td>09:00 - 12:00</td></tr>
+      <tr><td>Thursday</td><td>Programming</td><td>11:00 - 12:00</td></tr>
+      <tr><td colspan="3">Friday: Revision and Self Study</td></tr>
+    </tbody>
+  </table>
+  <h2>My Hobbies (Unordered List)</h2>
+  <ul>
+    <li>Reading</li><li>Cricket</li>
+    <li>Programming
+      <ul><li>HTML</li><li>CSS</li></ul>
+    </li>
+  </ul>
+  <h2>Steps to Create a Web Page (Ordered List)</h2>
+  <ol>
+    <li>Open Visual Studio Code.</li>
+    <li>Create a new file with the .html extension.</li>
+    <li>Write the HTML code and save the file.</li>
+    <li>Open the file in a web browser.</li>
+  </ol>
+  <h2>Letter-Style Ordered List</h2>
+  <ol type="A"><li>Headings</li><li>Paragraphs</li><li>Tables</li></ol>
+  <h2>Key Terms (Description List)</h2>
+  <dl>
+    <dt>HTML</dt><dd>The language used to create the structure of a web page.</dd>
+    <dt>Browser</dt><dd>A program that displays web pages, such as Chrome or Edge.</dd>
+  </dl>
+  <h2>My Favourite Subjects</h2>
+  <ul><li>Information and Communication Technology</li><li>Computer Science</li><li>Mathematics</li></ul>
+  <p class="highlight">HTML helps us create structured webpages.</p>
+</body>
+</html>
